@@ -1,0 +1,50 @@
+{
+  "kind": "pie",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": "Visits"
+    },
+    {
+      "name": "Sales"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Home",
+      "values": [
+        10,
+        2
+      ]
+    },
+    {
+      "label": "About",
+      "values": [
+        -3
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "line": 1,
+      "message": "\"stacked\" is for bar and area charts"
+    },
+    {
+      "line": 1,
+      "message": "unknown option \"horizontl\" (did you mean \"horizontal\"?)"
+    },
+    {
+      "line": 2,
+      "message": "a pie draws one series, the first"
+    },
+    {
+      "line": 5,
+      "message": "a slice can't be negative"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# chains, fan-out, fan-in, every arrow
+A -> B -> C
+C -> D, E
+D, E => F
+F <-> G
+G <- H
+H -- I
+I .. J
+J --> K: dashed\nlabel
+K ..> L
+L <-- A
+"Odd, name" -> L
+Lone box

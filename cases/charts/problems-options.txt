@@ -1,0 +1,5 @@
+pie stacked horizontl
+series: Visits, Sales
+
+Home: 10, 2
+About: -3

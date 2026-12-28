@@ -1,0 +1,20 @@
+participant Shop
+actor Customer
+Customer -> Shop: browse
+note over Shop: catalogue cached
+Shop create Cart: new
+Customer -> Cart: add item
+Cart --> Customer: ok
+loop until done
+  Customer -> Cart: add more
+  opt has coupon
+    Customer ->> Cart: apply coupon
+  Cart --> Customer: total
+note left of Customer: thinking
+note right of Cart: holds items
+note over Shop, Cart: one session
+par
+  Shop -> Shop: restock
+and
+  Cart -> Cart: expire
+Customer -->> Shop: bye

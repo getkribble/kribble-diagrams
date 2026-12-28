@@ -1,0 +1,19 @@
+Shape (abstract)
+  -origin: Point
+  +area(): number
+  +move(dx, dy)
+
+Drawable (interface)
+  +draw(ctx)
+
+Circle extends Shape
+Circle implements Drawable
+Circle
+  -radius: number
+
+Rectangle extends Shape
+Rectangle
+  -width: number
+  -height: number
+
+Group "1" *-- "1..*" Shape: contains

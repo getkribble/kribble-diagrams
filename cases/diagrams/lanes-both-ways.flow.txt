@@ -1,0 +1,6 @@
+lane Shop:
+  Order
+lane Bank:
+  Check
+Order -> Check: card number
+Check -> Order: accepted or not

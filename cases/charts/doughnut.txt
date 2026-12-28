@@ -1,0 +1,8 @@
+donut chart
+title: Browser share
+
+Chrome: 64%
+Safari: 19%
+Firefox: 4%
+Edge: 5%
+Other: 8%

@@ -1,0 +1,477 @@
+{
+  "elements": [
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 0,
+      "y": 0,
+      "width": 720,
+      "height": 937,
+      "id": "d91dd7983",
+      "kind": "lanes",
+      "lanes": [
+        {
+          "name": "Customer",
+          "width": 216
+        },
+        {
+          "name": "Shop",
+          "width": 336
+        },
+        {
+          "name": "Courier",
+          "width": 168
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d9b9ff8c4",
+      "points": [
+        {
+          "x": 132,
+          "y": 98
+        },
+        {
+          "x": 132,
+          "y": 142
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d969f2702",
+      "points": [
+        {
+          "x": 132,
+          "y": 210
+        },
+        {
+          "x": 132,
+          "y": 230
+        },
+        {
+          "x": 304,
+          "y": 230
+        },
+        {
+          "x": 304,
+          "y": 254
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d7dcb782d",
+      "points": [
+        {
+          "x": 120,
+          "y": 825
+        },
+        {
+          "x": 120,
+          "y": 845
+        },
+        {
+          "x": 72,
+          "y": 845
+        },
+        {
+          "x": 72,
+          "y": 869
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d8f86e5e7",
+      "points": [
+        {
+          "x": 304,
+          "y": 322
+        },
+        {
+          "x": 304,
+          "y": 342
+        },
+        {
+          "x": 357,
+          "y": 342
+        },
+        {
+          "x": 357,
+          "y": 366
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "[yes]",
+      "labelAt": {
+        "x": 468,
+        "y": 469
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d8530f3dc",
+      "points": [
+        {
+          "x": 442,
+          "y": 404
+        },
+        {
+          "x": 468,
+          "y": 404
+        },
+        {
+          "x": 468,
+          "y": 533
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "[no]",
+      "labelAt": {
+        "x": 252,
+        "y": 465
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d0706afbf",
+      "points": [
+        {
+          "x": 272,
+          "y": 404
+        },
+        {
+          "x": 252,
+          "y": 404
+        },
+        {
+          "x": 252,
+          "y": 480
+        },
+        {
+          "x": 300,
+          "y": 480
+        },
+        {
+          "x": 300,
+          "y": 533
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d135adb4c",
+      "points": [
+        {
+          "x": 300,
+          "y": 601
+        },
+        {
+          "x": 300,
+          "y": 840
+        },
+        {
+          "x": 72,
+          "y": 840
+        },
+        {
+          "x": 72,
+          "y": 869
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d317aac23",
+      "points": [
+        {
+          "x": 468,
+          "y": 601
+        },
+        {
+          "x": 468,
+          "y": 621
+        },
+        {
+          "x": 636,
+          "y": 621
+        },
+        {
+          "x": 636,
+          "y": 645
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "da1bb3ac5",
+      "points": [
+        {
+          "x": 636,
+          "y": 713
+        },
+        {
+          "x": 636,
+          "y": 733
+        },
+        {
+          "x": 120,
+          "y": 733
+        },
+        {
+          "x": 120,
+          "y": 757
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d9b409d23",
+      "kind": "start",
+      "x": 117,
+      "y": 62,
+      "width": 30,
+      "height": 30
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Place order",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "dd1496498",
+      "kind": "rounded-rect",
+      "x": 72,
+      "y": 148,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Check stock",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d57370661",
+      "kind": "rounded-rect",
+      "x": 240,
+      "y": 260,
+      "width": 128,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Receive goods",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "de72e4a28",
+      "kind": "rounded-rect",
+      "x": 48,
+      "y": 763,
+      "width": 144,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "dbdf7f116",
+      "kind": "end",
+      "x": 57,
+      "y": 875,
+      "width": 30,
+      "height": 30
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "In stock?",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d0f84c9fd",
+      "kind": "diamond",
+      "x": 278,
+      "y": 372,
+      "width": 158,
+      "height": 64
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Pack",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d99c0a8ec",
+      "kind": "rounded-rect",
+      "x": 408,
+      "y": 539,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Refund",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d3ce34703",
+      "kind": "rounded-rect",
+      "x": 240,
+      "y": 539,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Deliver",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d5769635a",
+      "kind": "rounded-rect",
+      "x": 576,
+      "y": 651,
+      "width": 120,
+      "height": 56
+    }
+  ],
+  "problems": []
+}

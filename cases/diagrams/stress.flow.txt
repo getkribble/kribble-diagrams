@@ -1,0 +1,93 @@
+# Generated: 40 services in four groups, many crossing edges (routing stress test).
+direction: right
+Edge:
+  Edge svc 0
+  Edge svc 1
+  Edge svc 2
+  Edge svc 3
+  Edge svc 4
+  Edge svc 5
+  Edge svc 6
+  Edge svc 7
+  Edge svc 8
+  Edge svc 9
+Core:
+  Core svc 0
+  Core svc 1
+  Core svc 2
+  Core svc 3
+  Core svc 4
+  Core svc 5
+  Core svc 6
+  Core svc 7
+  Core svc 8
+  Core svc 9
+Data:
+  Data svc 0
+  Data svc 1
+  Data svc 2
+  Data svc 3
+  Data svc 4
+  Data svc 5
+  Data svc 6
+  Data svc 7
+  Data svc 8
+  Data svc 9
+Jobs:
+  Jobs svc 0
+  Jobs svc 1
+  Jobs svc 2
+  Jobs svc 3
+  Jobs svc 4
+  Jobs svc 5
+  Jobs svc 6
+  Jobs svc 7
+  Jobs svc 8
+  Jobs svc 9
+Edge svc 0 -> Edge svc 4
+Edge svc 0 -> Core svc 2
+Edge svc 1 -> Core svc 2
+Edge svc 1 -> Edge svc 2
+Edge svc 2 -> Edge svc 5
+Edge svc 3 --> Edge svc 8
+Edge svc 4 -> Core svc 3
+Edge svc 5 --> Core svc 4
+Edge svc 5 -> Core svc 3
+Edge svc 6 --> Core svc 7
+Edge svc 7 --> Edge svc 9
+Edge svc 7 -> Core svc 6
+Edge svc 8 -> Core svc 8
+Edge svc 8 --> Core svc 7
+Edge svc 9 -> Core svc 1
+Core svc 0 -> Core svc 4
+Core svc 1 -> Data svc 2
+Core svc 2 -> Core svc 8
+Core svc 3 -> Core svc 7
+Core svc 4 -> Core svc 9
+Core svc 4 -> Data svc 2
+Core svc 5 --> Core svc 8
+Core svc 5 -> Data svc 3
+Core svc 6 -> Data svc 0
+Core svc 7 --> Data svc 7
+Core svc 8 -> Data svc 9
+Core svc 9 --> Jobs svc 1
+Core svc 9 -> Data svc 5
+Data svc 0 --> Data svc 9
+Data svc 0 -> Data svc 3
+Data svc 1 -> Data svc 5
+Data svc 2 -> Data svc 8
+Data svc 2 --> Data svc 9
+Data svc 3 --> Jobs svc 4
+Data svc 4 -> Data svc 5
+Data svc 4 -> Jobs svc 3
+Data svc 5 --> Jobs svc 5
+Data svc 6 -> Jobs svc 2
+Data svc 7 -> Data svc 8
+Data svc 9 -> Jobs svc 6
+Jobs svc 0 -> Jobs svc 9
+Jobs svc 0 --> Jobs svc 4
+Jobs svc 1 -> Jobs svc 6
+Jobs svc 3 -> Jobs svc 8
+Jobs svc 4 -> Jobs svc 9
+Jobs svc 5 --> Jobs svc 8
+Jobs svc 6 --> Jobs svc 7

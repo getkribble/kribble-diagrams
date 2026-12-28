@@ -1,0 +1,47 @@
+{
+  "kind": "doughnut",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Browser share",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "%",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "Chrome",
+      "values": [
+        64
+      ]
+    },
+    {
+      "label": "Safari",
+      "values": [
+        19
+      ]
+    },
+    {
+      "label": "Firefox",
+      "values": [
+        4
+      ]
+    },
+    {
+      "label": "Edge",
+      "values": [
+        5
+      ]
+    },
+    {
+      "label": "Other",
+      "values": [
+        8
+      ]
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,8 @@
+start -> Receive order
+Receive order -> fork
+fork -> Fill order, Send invoice
+Fill order -> Ship order
+Send invoice -> Receive payment
+Ship order, Receive payment -> join
+join -> Close order -> end
+Close order -> Archive [flow end]

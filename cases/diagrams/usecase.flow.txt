@@ -1,0 +1,6 @@
+direction: right
+Customer [actor] -- Place order, Track order
+Shop [boundary]:
+  Place order [usecase] include Log in [usecase]
+  Track order [usecase]
+  Apply coupon [usecase] extend Place order

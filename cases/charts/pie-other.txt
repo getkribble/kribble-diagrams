@@ -1,0 +1,13 @@
+pie
+title: Visitors by country
+
+United States: 3400
+Germany: 1250
+United Kingdom: 980
+France: 720
+India: 650
+Brazil: 410
+Japan: 380
+Canada: 300
+Spain: 210
+Italy: 190

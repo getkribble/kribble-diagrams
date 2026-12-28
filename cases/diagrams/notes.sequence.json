@@ -1,0 +1,511 @@
+{
+  "elements": [
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 144,
+      "y": 375,
+      "width": 218,
+      "height": 265,
+      "id": "d7b260778",
+      "kind": "fragment",
+      "operator": "loop",
+      "conditions": [
+        "[until done]"
+      ],
+      "dividers": []
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 158,
+      "y": 471,
+      "width": 190,
+      "height": 96,
+      "id": "d7e260c31",
+      "kind": "fragment",
+      "operator": "opt",
+      "conditions": [
+        "[has coupon]"
+      ],
+      "dividers": []
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 22,
+      "y": 825,
+      "width": 406,
+      "height": 196,
+      "id": "d7d260a9e",
+      "kind": "fragment",
+      "operator": "par",
+      "conditions": [
+        "",
+        ""
+      ],
+      "dividers": [
+        99
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Shop",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 1104,
+      "id": "ddc639123",
+      "kind": "lifeline",
+      "isActor": false,
+      "gaps": [
+        {
+          "from": 825,
+          "to": 852
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Customer",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 156,
+      "y": 0,
+      "width": 60,
+      "height": 1104,
+      "id": "dbf3ca04b",
+      "kind": "lifeline",
+      "isActor": true,
+      "gaps": [
+        {
+          "from": 375,
+          "to": 402
+        },
+        {
+          "from": 471,
+          "to": 498
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Cart",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 270,
+      "y": 213,
+      "width": 100,
+      "height": 891,
+      "id": "d996d7999",
+      "kind": "lifeline",
+      "isActor": false,
+      "gaps": []
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 314,
+      "y": 296,
+      "width": 12,
+      "height": 47,
+      "id": "d8686bad3",
+      "kind": "activation"
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 314,
+      "y": 439,
+      "width": 12,
+      "height": 169,
+      "id": "d8586b940",
+      "kind": "activation"
+    },
+    {
+      "stroke": "auto",
+      "fill": "#fff9db",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "catalogue cached",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": -18,
+      "y": 159,
+      "width": 137,
+      "height": 33,
+      "id": "d73f8906f",
+      "kind": "note"
+    },
+    {
+      "stroke": "auto",
+      "fill": "#fff9db",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "thinking",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 70,
+      "y": 660,
+      "width": 100,
+      "height": 33,
+      "id": "d72f88edc",
+      "kind": "note"
+    },
+    {
+      "stroke": "auto",
+      "fill": "#fff9db",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "holds items",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 336,
+      "y": 713,
+      "width": 100,
+      "height": 33,
+      "id": "d75f89395",
+      "kind": "note"
+    },
+    {
+      "stroke": "auto",
+      "fill": "#fff9db",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "one session",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 0,
+      "y": 766,
+      "width": 370,
+      "height": 33,
+      "id": "d74f89202",
+      "kind": "note"
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "browse",
+      "labelAt": {
+        "x": 118,
+        "y": 121
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1608bce2",
+      "points": [
+        {
+          "x": 186,
+          "y": 133
+        },
+        {
+          "x": 50,
+          "y": 133
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "new",
+      "labelAt": {
+        "x": 160,
+        "y": 221
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1708be75",
+      "points": [
+        {
+          "x": 50,
+          "y": 233
+        },
+        {
+          "x": 270,
+          "y": 233
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "add item",
+      "labelAt": {
+        "x": 250,
+        "y": 284
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1408b9bc",
+      "points": [
+        {
+          "x": 186,
+          "y": 296
+        },
+        {
+          "x": 314,
+          "y": 296
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "ok",
+      "labelAt": {
+        "x": 250,
+        "y": 331
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1508bb4f",
+      "points": [
+        {
+          "x": 314,
+          "y": 343
+        },
+        {
+          "x": 186,
+          "y": 343
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "add more",
+      "labelAt": {
+        "x": 250,
+        "y": 427
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1208b696",
+      "points": [
+        {
+          "x": 186,
+          "y": 439
+        },
+        {
+          "x": 314,
+          "y": 439
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "apply coupon",
+      "labelAt": {
+        "x": 250,
+        "y": 523
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1308b829",
+      "points": [
+        {
+          "x": 186,
+          "y": 535
+        },
+        {
+          "x": 314,
+          "y": 535
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "total",
+      "labelAt": {
+        "x": 250,
+        "y": 596
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1008b370",
+      "points": [
+        {
+          "x": 314,
+          "y": 608
+        },
+        {
+          "x": 186,
+          "y": 608
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "restock",
+      "labelAt": {
+        "x": 118,
+        "y": 883
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1108b503",
+      "points": [
+        {
+          "x": 50,
+          "y": 870
+        },
+        {
+          "x": 86,
+          "y": 870
+        },
+        {
+          "x": 86,
+          "y": 896
+        },
+        {
+          "x": 50,
+          "y": 896
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "expire",
+      "labelAt": {
+        "x": 384,
+        "y": 976
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1e08c97a",
+      "points": [
+        {
+          "x": 320,
+          "y": 963
+        },
+        {
+          "x": 356,
+          "y": 963
+        },
+        {
+          "x": 356,
+          "y": 989
+        },
+        {
+          "x": 320,
+          "y": 989
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "bye",
+      "labelAt": {
+        "x": 118,
+        "y": 1050
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1f08cb0d",
+      "points": [
+        {
+          "x": 186,
+          "y": 1062
+        },
+        {
+          "x": 50,
+          "y": 1062
+        }
+      ]
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,125 @@
+{
+  "kind": "line",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Daily requests",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "req",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "Day 1",
+      "values": [
+        14200
+      ]
+    },
+    {
+      "label": "Day 2",
+      "values": [
+        15100
+      ]
+    },
+    {
+      "label": "Day 3",
+      "values": [
+        14900
+      ]
+    },
+    {
+      "label": "Day 4",
+      "values": [
+        16800
+      ]
+    },
+    {
+      "label": "Day 5",
+      "values": [
+        17400
+      ]
+    },
+    {
+      "label": "Day 6",
+      "values": [
+        12100
+      ]
+    },
+    {
+      "label": "Day 7",
+      "values": [
+        11800
+      ]
+    },
+    {
+      "label": "Day 8",
+      "values": [
+        15600
+      ]
+    },
+    {
+      "label": "Day 9",
+      "values": [
+        16900
+      ]
+    },
+    {
+      "label": "Day 10",
+      "values": [
+        18200
+      ]
+    },
+    {
+      "label": "Day 11",
+      "values": [
+        18900
+      ]
+    },
+    {
+      "label": "Day 12",
+      "values": [
+        19400
+      ]
+    },
+    {
+      "label": "Day 13",
+      "values": [
+        13300
+      ]
+    },
+    {
+      "label": "Day 14",
+      "values": [
+        12900
+      ]
+    },
+    {
+      "label": "Day 15",
+      "values": [
+        17100
+      ]
+    },
+    {
+      "label": "Day 16",
+      "values": [
+        19800
+      ]
+    },
+    {
+      "label": "Day 17",
+      "values": [
+        21000
+      ]
+    },
+    {
+      "label": "Day 18",
+      "values": [
+        22400
+      ]
+    }
+  ],
+  "problems": []
+}

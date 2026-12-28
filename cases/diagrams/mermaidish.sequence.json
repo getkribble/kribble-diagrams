@@ -1,0 +1,308 @@
+{
+  "elements": [
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 22,
+      "y": 125,
+      "width": 188,
+      "height": 182,
+      "id": "d7b260778",
+      "kind": "fragment",
+      "operator": "alt",
+      "conditions": [
+        "[ok]",
+        "[busy]"
+      ],
+      "dividers": [
+        92
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 8,
+      "y": 333,
+      "width": 216,
+      "height": 264,
+      "id": "d7e260c31",
+      "kind": "fragment",
+      "operator": "critical",
+      "conditions": [
+        "[lock]",
+        ""
+      ],
+      "dividers": [
+        221
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "x": 22,
+      "y": 429,
+      "width": 127,
+      "height": 103,
+      "id": "d7d260a9e",
+      "kind": "fragment",
+      "operator": "break",
+      "conditions": [
+        "[failed]"
+      ],
+      "dividers": []
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Alice",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 633,
+      "id": "d8f77a439",
+      "kind": "lifeline",
+      "isActor": false,
+      "gaps": [
+        {
+          "from": 125,
+          "to": 152
+        },
+        {
+          "from": 217,
+          "to": 244
+        },
+        {
+          "from": 333,
+          "to": 360
+        },
+        {
+          "from": 429,
+          "to": 456
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Bob",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 132,
+      "y": 0,
+      "width": 100,
+      "height": 633,
+      "id": "d12b8169e",
+      "kind": "lifeline",
+      "isActor": false,
+      "gaps": []
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "A - B",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 264,
+      "y": 0,
+      "width": 100,
+      "height": 633,
+      "id": "d1c63c12b",
+      "kind": "lifeline",
+      "isActor": false,
+      "gaps": []
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 176,
+      "y": 93,
+      "width": 12,
+      "height": 96,
+      "id": "de3139bce",
+      "kind": "activation"
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "hi",
+      "labelAt": {
+        "x": 113,
+        "y": 81
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1608bce2",
+      "points": [
+        {
+          "x": 50,
+          "y": 93
+        },
+        {
+          "x": 176,
+          "y": 93
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "hello",
+      "labelAt": {
+        "x": 113,
+        "y": 177
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1708be75",
+      "points": [
+        {
+          "x": 176,
+          "y": 189
+        },
+        {
+          "x": 50,
+          "y": 189
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "later",
+      "labelAt": {
+        "x": 116,
+        "y": 263
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1408b9bc",
+      "points": [
+        {
+          "x": 182,
+          "y": 275
+        },
+        {
+          "x": 50,
+          "y": 275
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "write",
+      "labelAt": {
+        "x": 116,
+        "y": 385
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1508bb4f",
+      "points": [
+        {
+          "x": 50,
+          "y": 397
+        },
+        {
+          "x": 182,
+          "y": 397
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "triangle",
+      "label": "retry",
+      "labelAt": {
+        "x": 110,
+        "y": 487
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d1208b696",
+      "points": [
+        {
+          "x": 50,
+          "y": 474
+        },
+        {
+          "x": 86,
+          "y": 474
+        },
+        {
+          "x": 86,
+          "y": 500
+        },
+        {
+          "x": 50,
+          "y": 500
+        }
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "line": 13,
+      "message": "one sender and one receiver per message"
+    },
+    {
+      "line": 14,
+      "message": "write note over A, note left of A or note right of A"
+    }
+  ]
+}

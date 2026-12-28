@@ -1,0 +1,63 @@
+{
+  "kind": "bar",
+  "isStacked": true,
+  "isHorizontal": false,
+  "title": "Support tickets",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": "Bugs"
+    },
+    {
+      "name": "Questions"
+    },
+    {
+      "name": "Feature requests"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Mon",
+      "values": [
+        12,
+        30,
+        5
+      ]
+    },
+    {
+      "label": "Tue",
+      "values": [
+        9,
+        28,
+        7
+      ]
+    },
+    {
+      "label": "Wed",
+      "values": [
+        15,
+        22,
+        4
+      ]
+    },
+    {
+      "label": "Thu",
+      "values": [
+        7,
+        25,
+        9
+      ]
+    },
+    {
+      "label": "Fri",
+      "values": [
+        4,
+        18,
+        3
+      ]
+    }
+  ],
+  "problems": []
+}

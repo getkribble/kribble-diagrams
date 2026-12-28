@@ -1,0 +1,7 @@
+pie
+title: Where the week goes
+
+Building: 22
+Meetings: 12
+Review [purple]: 6
+Support: 4

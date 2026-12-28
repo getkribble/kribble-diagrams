@@ -1,0 +1,71 @@
+{
+  "kind": "line",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Weekly active users",
+  "rowTitle": "Week",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": "Web"
+    },
+    {
+      "name": "Desktop"
+    },
+    {
+      "name": "IDE"
+    }
+  ],
+  "rows": [
+    {
+      "label": "W1",
+      "values": [
+        1200,
+        400,
+        150
+      ]
+    },
+    {
+      "label": "W2",
+      "values": [
+        1320,
+        460,
+        210
+      ]
+    },
+    {
+      "label": "W3",
+      "values": [
+        1290,
+        520,
+        260
+      ]
+    },
+    {
+      "label": "W4",
+      "values": [
+        1480,
+        610,
+        330
+      ]
+    },
+    {
+      "label": "W5",
+      "values": [
+        1610,
+        700,
+        420
+      ]
+    },
+    {
+      "label": "W6",
+      "values": [
+        1750,
+        790,
+        515
+      ]
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,4 @@
+direction: up
+look: clean
+Start here -> Middle -> Top
+Middle -> Side

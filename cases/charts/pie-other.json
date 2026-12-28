@@ -1,0 +1,77 @@
+{
+  "kind": "pie",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Visitors by country",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "United States",
+      "values": [
+        3400
+      ]
+    },
+    {
+      "label": "Germany",
+      "values": [
+        1250
+      ]
+    },
+    {
+      "label": "United Kingdom",
+      "values": [
+        980
+      ]
+    },
+    {
+      "label": "France",
+      "values": [
+        720
+      ]
+    },
+    {
+      "label": "India",
+      "values": [
+        650
+      ]
+    },
+    {
+      "label": "Brazil",
+      "values": [
+        410
+      ]
+    },
+    {
+      "label": "Japan",
+      "values": [
+        380
+      ]
+    },
+    {
+      "label": "Canada",
+      "values": [
+        300
+      ]
+    },
+    {
+      "label": "Spain",
+      "values": [
+        210
+      ]
+    },
+    {
+      "label": "Italy",
+      "values": [
+        190
+      ]
+    }
+  ],
+  "problems": []
+}

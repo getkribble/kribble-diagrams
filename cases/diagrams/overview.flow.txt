@@ -1,0 +1,26 @@
+direction: right
+# Who talks to what
+Writer [person] -> Web editor
+Agent [person] -> command line, MCP server
+
+Clients [blue]:
+  Web editor -> REST API
+  Desktop app -> REST API
+  command line -> REST API
+  VS Code extension -> command line
+
+Server:
+  REST API -> Notes, Search, Publications
+  MCP server -> Notes
+  Notes -> Converter
+  Notes -> Postgres
+  Notes --> Search: index
+  Publications -> Converter
+  Publications --> PDF export: render
+  Search -> Meilisearch
+
+Storage [dashed]:
+  Postgres [cylinder]
+  Meilisearch [cylinder]
+  Files [cylinder]
+Notes -> Files

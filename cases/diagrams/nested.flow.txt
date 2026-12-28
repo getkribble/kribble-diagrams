@@ -1,0 +1,8 @@
+Outer [green]:
+  Inner:
+    A -> B
+  C
+Other:
+  D -> E
+B -> D
+Outer -> Other: groups connect

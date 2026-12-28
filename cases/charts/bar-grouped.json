@@ -1,0 +1,55 @@
+{
+  "kind": "bar",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Signups by plan",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": "Free"
+    },
+    {
+      "name": "Team"
+    },
+    {
+      "name": "Business"
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        820,
+        240,
+        60
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        910,
+        265,
+        72
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        1040,
+        301,
+        75
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        1210,
+        344,
+        91
+      ]
+    }
+  ],
+  "problems": []
+}

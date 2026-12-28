@@ -1,0 +1,233 @@
+{
+  "elements": [
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "open-triangle",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d868d0aca",
+      "points": [
+        {
+          "x": 246,
+          "y": 395
+        },
+        {
+          "x": 246,
+          "y": 359
+        },
+        {
+          "x": 145,
+          "y": 359
+        },
+        {
+          "x": 145,
+          "y": 322
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "open-triangle",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "da64bfc91",
+      "points": [
+        {
+          "x": 270,
+          "y": 395
+        },
+        {
+          "x": 270,
+          "y": 356
+        },
+        {
+          "x": 321,
+          "y": 356
+        },
+        {
+          "x": 321,
+          "y": 316
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "open-triangle",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d9468339f",
+      "points": [
+        {
+          "x": 70,
+          "y": 386
+        },
+        {
+          "x": 70,
+          "y": 354
+        },
+        {
+          "x": 121,
+          "y": 354
+        },
+        {
+          "x": 121,
+          "y": 322
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "diamond",
+      "endHead": "none",
+      "label": "contains",
+      "labelAt": {
+        "x": 133,
+        "y": 137
+      },
+      "startLabel": "1",
+      "endLabel": "1..*",
+      "id": "df74a5dc5",
+      "points": [
+        {
+          "x": 133,
+          "y": 67
+        },
+        {
+          "x": 133,
+          "y": 206
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "ddf3eb402",
+      "kind": "class",
+      "header": "Shape",
+      "attributes": "-origin: Point",
+      "operations": "+area(): number\n+move(dx, dy)",
+      "isAbstract": true,
+      "x": 63,
+      "y": 212,
+      "width": 140,
+      "height": 104
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d5ec6b16b",
+      "kind": "class",
+      "header": "«interface»\nDrawable",
+      "attributes": "",
+      "operations": "+draw(ctx)",
+      "isAbstract": false,
+      "x": 251,
+      "y": 219,
+      "width": 140,
+      "height": 91
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "db4766075",
+      "kind": "class",
+      "header": "Circle",
+      "attributes": "-radius: number",
+      "operations": "",
+      "isAbstract": false,
+      "x": 188,
+      "y": 401,
+      "width": 140,
+      "height": 74
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d2ac168f2",
+      "kind": "class",
+      "header": "Rectangle",
+      "attributes": "-width: number\n-height: number",
+      "operations": "",
+      "isAbstract": false,
+      "x": 0,
+      "y": 392,
+      "width": 140,
+      "height": 91
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "dcaef8d08",
+      "kind": "class",
+      "header": "Group",
+      "attributes": "",
+      "operations": "",
+      "isAbstract": false,
+      "x": 63,
+      "y": 0,
+      "width": 140,
+      "height": 61
+    }
+  ],
+  "problems": []
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "bar",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Monthly net change",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "%",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "Jan",
+      "values": [
+        4.2
+      ]
+    },
+    {
+      "label": "Feb",
+      "values": [
+        -1.5
+      ]
+    },
+    {
+      "label": "Mar",
+      "values": [
+        2.8
+      ]
+    },
+    {
+      "label": "Apr",
+      "values": [
+        -3.1
+      ]
+    },
+    {
+      "label": "May",
+      "colour": "green",
+      "values": [
+        6
+      ]
+    }
+  ],
+  "problems": []
+}

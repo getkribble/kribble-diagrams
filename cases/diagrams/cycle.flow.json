@@ -1,0 +1,223 @@
+{
+  "elements": [
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d60a4ffc6",
+      "points": [
+        {
+          "x": 106,
+          "y": 62
+        },
+        {
+          "x": 106,
+          "y": 107
+        },
+        {
+          "x": 48,
+          "y": 107
+        },
+        {
+          "x": 48,
+          "y": 161
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d2e9c5a10",
+      "points": [
+        {
+          "x": 60,
+          "y": 229
+        },
+        {
+          "x": 60,
+          "y": 281
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d2f7f45aa",
+      "points": [
+        {
+          "x": 78,
+          "y": 349
+        },
+        {
+          "x": 78,
+          "y": 375
+        },
+        {
+          "x": 122,
+          "y": 375
+        },
+        {
+          "x": 122,
+          "y": 401
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "changes",
+      "labelAt": {
+        "x": 101,
+        "y": 134
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "ddfc07bf4",
+      "points": [
+        {
+          "x": 72,
+          "y": 161
+        },
+        {
+          "x": 72,
+          "y": 117
+        },
+        {
+          "x": 130,
+          "y": 117
+        },
+        {
+          "x": 130,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "new version",
+      "labelAt": {
+        "x": 196,
+        "y": 232
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d53bdebba",
+      "points": [
+        {
+          "x": 146,
+          "y": 401
+        },
+        {
+          "x": 146,
+          "y": 62
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Draft",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "da082bc78",
+      "kind": "rounded-rect",
+      "x": 70,
+      "y": 0,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Review",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "dbf3e196d",
+      "kind": "rounded-rect",
+      "x": 0,
+      "y": 167,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Approved",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d88e55dc6",
+      "kind": "rounded-rect",
+      "x": 18,
+      "y": 287,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Published",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d1f42516d",
+      "kind": "rounded-rect",
+      "x": 74,
+      "y": 407,
+      "width": 120,
+      "height": 56
+    }
+  ],
+  "problems": []
+}

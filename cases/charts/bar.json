@@ -1,0 +1,41 @@
+{
+  "kind": "bar",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Revenue by quarter",
+  "rowTitle": "",
+  "valueTitle": "Thousands",
+  "unit": "$",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "Q1",
+      "values": [
+        120
+      ]
+    },
+    {
+      "label": "Q2",
+      "values": [
+        135
+      ]
+    },
+    {
+      "label": "Q3",
+      "values": [
+        150.5
+      ]
+    },
+    {
+      "label": "Q4",
+      "values": [
+        171
+      ]
+    }
+  ],
+  "problems": []
+}

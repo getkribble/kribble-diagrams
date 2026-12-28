@@ -1,0 +1,9 @@
+bar stacked
+title: Support tickets
+series: Bugs, Questions, Feature requests
+
+Mon: 12, 30, 5
+Tue: 9, 28, 7
+Wed: 15, 22, 4
+Thu: 7, 25, 9
+Fri: 4, 18, 3

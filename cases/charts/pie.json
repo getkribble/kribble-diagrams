@@ -1,0 +1,42 @@
+{
+  "kind": "pie",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Where the week goes",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "Building",
+      "values": [
+        22
+      ]
+    },
+    {
+      "label": "Meetings",
+      "values": [
+        12
+      ]
+    },
+    {
+      "label": "Review",
+      "colour": "purple",
+      "values": [
+        6
+      ]
+    },
+    {
+      "label": "Support",
+      "values": [
+        4
+      ]
+    }
+  ],
+  "problems": []
+}

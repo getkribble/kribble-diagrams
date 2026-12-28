@@ -1,0 +1,64 @@
+{
+  "kind": "bar",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Typos everywhere",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": "One"
+    },
+    {
+      "name": "Two"
+    }
+  ],
+  "rows": [
+    {
+      "label": "A",
+      "values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "label": "B",
+      "values": [
+        4,
+        null
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "line": 1,
+      "message": "unknown chart kind \"barz\" (did you mean \"bar\"?)"
+    },
+    {
+      "line": 1,
+      "message": "unknown option \"stackd\" (did you mean \"stacked\"?)"
+    },
+    {
+      "line": 3,
+      "message": "unknown colour \"rd\" (did you mean \"red\"?)"
+    },
+    {
+      "line": 5,
+      "message": "\"A\" has 3 values for 2 series"
+    },
+    {
+      "line": 6,
+      "message": "\"x\" isn't a number"
+    },
+    {
+      "line": 7,
+      "message": "a row is a label, a colon and its values, like \"Q1: 120\""
+    },
+    {
+      "line": 8,
+      "message": "a row needs a label"
+    }
+  ]
+}

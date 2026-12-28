@@ -1,0 +1,11 @@
+lane Customer:
+  start -> Place order -> Check stock
+  Receive goods -> end
+lane Shop:
+  Check stock -> In stock?
+  In stock? -> Pack: [yes]
+  In stock? -> Refund: [no]
+  Refund -> end
+  Pack -> Deliver
+lane Courier:
+  Deliver -> Receive goods

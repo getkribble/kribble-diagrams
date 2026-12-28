@@ -1,0 +1,9 @@
+direction: down
+Box -> Square [square] -> Circle [circle] -> Diamond [diamond]
+Diamond -> Cylinder [cylinder, teal] -> Queue [queue, #e8590c]
+Queue -> Cloud [cloud, purple] -> Document [document]
+Document -> Person [person] -> Note [note]
+Note -> Component [component] -> Package [package]
+Package -> Text [text] -> Use case [usecase]
+Use case -> Object [object, dotted] -> Thick [thick, red]
+Thick -> Pink #pink

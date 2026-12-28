@@ -1,0 +1,11 @@
+line
+title: Weekly active users
+series: Web, Desktop, IDE
+x: Week
+
+W1: 1200, 400, 150
+W2: 1320, 460, 210
+W3: 1290, 520, 260
+W4: 1480, 610, 330
+W5: 1610, 700, 420
+W6: 1750, 790, 515

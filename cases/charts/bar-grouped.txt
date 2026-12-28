@@ -1,0 +1,8 @@
+bar
+title: Signups by plan
+series: Free, Team, Business
+
+Jan: 820, 240, 60
+Feb: 910, 265, 72
+Mar: 1040, 301, 75
+Apr: 1210, 344, 91

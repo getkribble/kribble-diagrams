@@ -1,0 +1,131 @@
+{
+  "elements": [
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 0,
+      "y": 0,
+      "width": 336,
+      "height": 309,
+      "id": "d91dd7983",
+      "kind": "lanes",
+      "lanes": [
+        {
+          "name": "Shop",
+          "width": 168
+        },
+        {
+          "name": "Bank",
+          "width": 168
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "card number",
+      "labelAt": {
+        "x": 156,
+        "y": 187
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d477959b7",
+      "points": [
+        {
+          "x": 72,
+          "y": 124
+        },
+        {
+          "x": 72,
+          "y": 170
+        },
+        {
+          "x": 240,
+          "y": 170
+        },
+        {
+          "x": 240,
+          "y": 215
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "accepted or not",
+      "labelAt": {
+        "x": 230,
+        "y": 127
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "ddf1c3bef",
+      "points": [
+        {
+          "x": 264,
+          "y": 215
+        },
+        {
+          "x": 264,
+          "y": 144
+        },
+        {
+          "x": 96,
+          "y": 144
+        },
+        {
+          "x": 96,
+          "y": 124
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Order",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d29a353a3",
+      "kind": "rounded-rect",
+      "x": 24,
+      "y": 62,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Check",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "da68581b3",
+      "kind": "rounded-rect",
+      "x": 192,
+      "y": 221,
+      "width": 120,
+      "height": 56
+    }
+  ],
+  "problems": []
+}

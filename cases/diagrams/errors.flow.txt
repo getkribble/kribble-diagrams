@@ -1,0 +1,10 @@
+A -> B [cylindr]
+B -> C #purpel
+-> D
+E ->
+F [box, pinkish]
+G #12345
+Group without members:
+H "1" "2" -> I
+J -> "K
+lane X: Y

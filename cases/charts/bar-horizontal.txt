@@ -1,0 +1,9 @@
+bar horizontal
+title: Time to first response
+unit: min
+
+Billing: 42
+Onboarding questions: 18
+Integrations: 65
+"Security, compliance": 120
+Other: 30

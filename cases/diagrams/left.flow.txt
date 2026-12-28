@@ -1,0 +1,4 @@
+direction: left
+A -> B -> C
+A -> C
+B -> B: again

@@ -1,0 +1,47 @@
+{
+  "kind": "bar",
+  "isStacked": false,
+  "isHorizontal": true,
+  "title": "Time to first response",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "min",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "Billing",
+      "values": [
+        42
+      ]
+    },
+    {
+      "label": "Onboarding questions",
+      "values": [
+        18
+      ]
+    },
+    {
+      "label": "Integrations",
+      "values": [
+        65
+      ]
+    },
+    {
+      "label": "Security, compliance",
+      "values": [
+        120
+      ]
+    },
+    {
+      "label": "Other",
+      "values": [
+        30
+      ]
+    }
+  ],
+  "problems": []
+}

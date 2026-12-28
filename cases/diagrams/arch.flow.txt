@@ -1,0 +1,14 @@
+direction: right
+Browser [person] -> Web app
+
+Frontend [blue]:
+  Web app -> API gateway
+
+Backend:
+  API gateway -> Auth, Notes
+  Notes -> Postgres [cylinder]
+  Notes --> Jobs [queue]: publish
+
+Workers [dashed]:
+  Jobs -> Mailer, Indexer
+  Indexer -> Search [cylinder]

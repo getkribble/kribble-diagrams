@@ -1,0 +1,9 @@
+bar
+title: Monthly net change
+unit: %
+
+Jan: 4.2
+Feb: -1.5
+Mar: 2.8
+Apr: -3.1
+May [green]: 6

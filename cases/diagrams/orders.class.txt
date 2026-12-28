@@ -1,0 +1,25 @@
+direction: down
+package Sales:
+  Order
+    +id: UUID
+    +placed: Date
+    +total(): Money
+  Line item
+    +qty: int
+    +price: Money
+Customer
+  +name: string
+  +orders(): Order[]
+Customer "1" -- "*" Order: places
+Order "1" *-- "1..*" Line item
+Line item ..> Product
+Product (interface)
+  +sku(): string
+Status (enum)
+  NEW
+  PAID
+  SHIPPED
+Order --> Status
+Discount o-- Order
+Gift card implements Product
+Order: oops

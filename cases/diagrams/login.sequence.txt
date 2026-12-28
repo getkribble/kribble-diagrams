@@ -1,0 +1,12 @@
+actor User
+User -> Web: sign in
+Web -> API: POST /login
+API -> DB: find user
+DB --> API: user
+alt password ok
+  API --> Web: token
+  Web ->> Analytics: signed in
+else wrong password
+  API --> Web: 401
+end
+Web -> Web: show result

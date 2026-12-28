@@ -1,0 +1,34 @@
+{
+  "kind": "bar",
+  "isStacked": false,
+  "isHorizontal": false,
+  "title": "Forgot the kind",
+  "rowTitle": "",
+  "valueTitle": "",
+  "unit": "",
+  "series": [
+    {
+      "name": ""
+    }
+  ],
+  "rows": [
+    {
+      "label": "A",
+      "values": [
+        1
+      ]
+    },
+    {
+      "label": "B",
+      "values": [
+        2
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "line": 1,
+      "message": "a chart starts with its kind: bar, line, area, pie or doughnut"
+    }
+  ]
+}

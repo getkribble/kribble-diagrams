@@ -1,0 +1,8 @@
+barz stackd
+title: Typos everywhere
+series: One [rd], Two
+
+A: 1, 2, 3
+B: 4, x
+C 5
+: 6

@@ -1,0 +1,356 @@
+{
+  "elements": [
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "x": 0,
+      "y": 0,
+      "width": 1008,
+      "height": 390,
+      "id": "d91dd7983",
+      "kind": "lanes",
+      "lanes": [
+        {
+          "name": "X",
+          "width": 1008
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d57ca3ee2",
+      "points": [
+        {
+          "x": 84,
+          "y": 124
+        },
+        {
+          "x": 84,
+          "y": 154
+        },
+        {
+          "x": 357,
+          "y": 154
+        },
+        {
+          "x": 357,
+          "y": 184
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "d3b1ffa18",
+      "points": [
+        {
+          "x": 357,
+          "y": 252
+        },
+        {
+          "x": 357,
+          "y": 296
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "1",
+      "endLabel": "",
+      "id": "dbaed8608",
+      "points": [
+        {
+          "x": 588,
+          "y": 124
+        },
+        {
+          "x": 588,
+          "y": 154
+        },
+        {
+          "x": 525,
+          "y": 154
+        },
+        {
+          "x": 525,
+          "y": 184
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "df978f5f8",
+      "points": [
+        {
+          "x": 756,
+          "y": 124
+        },
+        {
+          "x": 756,
+          "y": 154
+        },
+        {
+          "x": 693,
+          "y": 154
+        },
+        {
+          "x": 693,
+          "y": 184
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "A",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d01e43030",
+      "kind": "rounded-rect",
+      "x": 24,
+      "y": 62,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "B",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d04e434e9",
+      "kind": "rounded-rect",
+      "x": 297,
+      "y": 190,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "C",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d03e43356",
+      "kind": "rounded-rect",
+      "x": 297,
+      "y": 302,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "F",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d08e43b35",
+      "kind": "rounded-rect",
+      "x": 192,
+      "y": 62,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "G",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d07e439a2",
+      "kind": "rounded-rect",
+      "x": 360,
+      "y": 62,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "H",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d0ae43e5b",
+      "kind": "rounded-rect",
+      "x": 528,
+      "y": 62,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "I",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d09e43cc8",
+      "kind": "rounded-rect",
+      "x": 465,
+      "y": 190,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "J",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d0ce44181",
+      "kind": "rounded-rect",
+      "x": 696,
+      "y": 62,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "K",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "d0be43fee",
+      "kind": "rounded-rect",
+      "x": 633,
+      "y": 190,
+      "width": 120,
+      "height": 56
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Y",
+      "labelPlace": "centred",
+      "fontSize": 16,
+      "id": "df9e42398",
+      "kind": "rounded-rect",
+      "x": 864,
+      "y": 62,
+      "width": 120,
+      "height": 56
+    }
+  ],
+  "problems": [
+    {
+      "line": 1,
+      "message": "unknown shape or style \"cylindr\": did you mean cylinder?"
+    },
+    {
+      "line": 2,
+      "message": "unknown colour purpel: did you mean purple?"
+    },
+    {
+      "line": 3,
+      "message": "-> needs a name before it"
+    },
+    {
+      "line": 4,
+      "message": "-> needs a name after it"
+    },
+    {
+      "line": 5,
+      "message": "unknown shape or style \"pinkish\": did you mean pink?"
+    },
+    {
+      "line": 6,
+      "message": "a hex colour has 3 or 6 digits"
+    },
+    {
+      "line": 7,
+      "message": "nothing is in Group without members: indent the lines that belong to it"
+    },
+    {
+      "line": 7,
+      "message": "groups can't be used with lanes: the group is left out"
+    },
+    {
+      "line": 8,
+      "message": "start labels go right before an arrow: A \"1\" -> B"
+    },
+    {
+      "line": 9,
+      "message": "missing closing quote"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Alice -> Bob: hi
+alt ok
+Bob --> Alice: hello
+else busy
+Bob --> Alice: later
+end
+critical lock
+Alice -> Bob: write
+break failed
+Alice -> Alice: retry
+end
+else
+Alice -> Bob, Carol: x
+note Bob: bad
+A - B

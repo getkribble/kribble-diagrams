@@ -1,0 +1,13 @@
+# Readings with a sensor outage on Thursday.
+line
+title: Server room temperature
+unit: °C
+min: 15
+
+Mon: 21.5
+Tue: 22.1
+Wed: 21.8
+Thu:
+Fri: 23.4
+Sat: 22.9
+Sun: 22.6

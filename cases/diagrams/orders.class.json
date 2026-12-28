@@ -1,0 +1,362 @@
+{
+  "elements": [
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "Sales",
+      "labelPlace": "top-left",
+      "fontSize": 16,
+      "x": 43,
+      "y": 238,
+      "width": 243,
+      "height": 358,
+      "id": "d3203f4c4",
+      "kind": "package"
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "none",
+      "label": "places",
+      "labelAt": {
+        "x": 102,
+        "y": 182
+      },
+      "startLabel": "1",
+      "endLabel": "*",
+      "id": "d6eb701d7",
+      "points": [
+        {
+          "x": 102,
+          "y": 93
+        },
+        {
+          "x": 102,
+          "y": 270
+        },
+        {
+          "x": 184,
+          "y": 270
+        },
+        {
+          "x": 184,
+          "y": 295
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "diamond",
+      "endHead": "none",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "1",
+      "endLabel": "1..*",
+      "id": "db584f6ba",
+      "points": [
+        {
+          "x": 184,
+          "y": 411
+        },
+        {
+          "x": 184,
+          "y": 445
+        },
+        {
+          "x": 133,
+          "y": 445
+        },
+        {
+          "x": 133,
+          "y": 479
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "dff6f4dad",
+      "points": [
+        {
+          "x": 133,
+          "y": 582
+        },
+        {
+          "x": 133,
+          "y": 648
+        },
+        {
+          "x": 70,
+          "y": 648
+        },
+        {
+          "x": 70,
+          "y": 671
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "arrow",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "dfb029fa5",
+      "points": [
+        {
+          "x": 208,
+          "y": 411
+        },
+        {
+          "x": 208,
+          "y": 473
+        },
+        {
+          "x": 258,
+          "y": 473
+        },
+        {
+          "x": 258,
+          "y": 654
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "startHead": "open-diamond",
+      "endHead": "none",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "dbc24d7b4",
+      "points": [
+        {
+          "x": 290,
+          "y": 80
+        },
+        {
+          "x": 290,
+          "y": 222
+        },
+        {
+          "x": 208,
+          "y": 222
+        },
+        {
+          "x": 208,
+          "y": 295
+        }
+      ]
+    },
+    {
+      "kind": "line",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "isHandDrawn": true,
+      "startHead": "none",
+      "endHead": "open-triangle",
+      "label": "",
+      "labelAt": {
+        "x": 0,
+        "y": 0
+      },
+      "startLabel": "",
+      "endLabel": "",
+      "id": "dcce71b14",
+      "points": [
+        {
+          "x": 70,
+          "y": 842
+        },
+        {
+          "x": 70,
+          "y": 774
+        }
+      ]
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d29a353a3",
+      "kind": "class",
+      "header": "Order",
+      "attributes": "+id: UUID\n+placed: Date",
+      "operations": "+total(): Money",
+      "isAbstract": false,
+      "x": 126,
+      "y": 301,
+      "width": 140,
+      "height": 104
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d9461ba0a",
+      "kind": "class",
+      "header": "Line item",
+      "attributes": "+qty: int\n+price: Money",
+      "operations": "",
+      "isAbstract": false,
+      "x": 63,
+      "y": 485,
+      "width": 140,
+      "height": 91
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d93afebdd",
+      "kind": "class",
+      "header": "Customer",
+      "attributes": "+name: string",
+      "operations": "+orders(): Order[]",
+      "isAbstract": false,
+      "x": 32,
+      "y": 0,
+      "width": 140,
+      "height": 87
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d98c892a0",
+      "kind": "class",
+      "header": "«interface»\nProduct",
+      "attributes": "",
+      "operations": "+sku(): string",
+      "isAbstract": false,
+      "x": 0,
+      "y": 677,
+      "width": 140,
+      "height": 91
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d9b637413",
+      "kind": "class",
+      "header": "«enumeration»\nStatus",
+      "attributes": "NEW\nPAID\nSHIPPED",
+      "operations": "",
+      "isAbstract": false,
+      "x": 188,
+      "y": 660,
+      "width": 140,
+      "height": 124
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d18be6932",
+      "kind": "class",
+      "header": "Discount",
+      "attributes": "",
+      "operations": "",
+      "isAbstract": false,
+      "x": 220,
+      "y": 13,
+      "width": 140,
+      "height": 61
+    },
+    {
+      "stroke": "auto",
+      "fill": "none",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "isHandDrawn": true,
+      "label": "",
+      "labelPlace": "centred",
+      "fontSize": 14,
+      "id": "d24618feb",
+      "kind": "class",
+      "header": "Gift card",
+      "attributes": "",
+      "operations": "",
+      "isAbstract": false,
+      "x": 0,
+      "y": 848,
+      "width": 140,
+      "height": 61
+    }
+  ],
+  "problems": [
+    {
+      "line": 25,
+      "message": "members go on their own lines, indented under the class"
+    }
+  ]
+}

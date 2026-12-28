@@ -1,0 +1,7 @@
+Editor -> Engine: text and cursor
+Engine -> Live page: the finished page
+Live page -> Engine: clicks
+Engine -> Editor: file and line to open
+Engine -> Files [cylinder]: reads
+Files -> Engine: the text
+Engine -> Files: writes
